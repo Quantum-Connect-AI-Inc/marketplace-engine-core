@@ -17,7 +17,7 @@
     "dist:flasher": "electron-builder --win --x64 --config electron-builder-flasher.json"
   },
   "dependencies": {
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   },
   "//flasher": "The flasher WRITE ENGINE is Raspberry Pi Imager (rpi-imager.exe) — an external native app, install: winget install RaspberryPiFoundation.RaspberryPiImager (or set RPI_IMAGER). We do NOT use etcher-sdk/@ronomon/direct-io: their O_DIRECT external buffers are blocked by Electron 32's V8 sandbox and buffered-IO verify is untrustworthy. The only native npm deps the flasher needs are drivelist (drive enumeration; N-API, loads under Electron) and @vscode/sudo-prompt (elevation). After npm install run: npx electron-rebuild -f -w drivelist. Pure modules (flasher/safety.js, flasher/inject.js) + their tests need none of these.",
   "optionalDependencies": {
